@@ -33,7 +33,7 @@ Repository: <https://github.com/cemcelikgh/typing-speed>
 ### Weather Forecast
 
 Live Demo: <https://turkey-weather-forecast.netlify.app/>  
-Repository: <https://github.com/cemcelikgh/weather_forecast>
+Repository: <https://github.com/cemcelikgh/weather-forecast>
 
 [![Weather Forecast Preview](/weather-forecast.png "Display Weather Forecast")](https://turkey-weather-forecast.netlify.app/)
 
@@ -84,12 +84,11 @@ Repository: <https://github.com/cemcelikgh/notes>
 
 ***
 
-### Creating an NPM Package
+### An NPM Package Creating
 
 Package: <https://www.npmjs.com/package/red-green-blue-buttons>  
-Repository: <https://github.com/cemcelikgh/a-npm-package-creating>  
-Live Example: <https://red-green-blue-buttons.netlify.app/>
-
+Live Example: <https://red-green-blue-buttons.netlify.app/>  
+Repository: <https://github.com/cemcelikgh/an-npm-package-creating>
 
 [![NPM](https://img.shields.io/npm/v/red-green-blue-buttons.svg)](https://www.npmjs.com/package/red-green-blue-buttons) [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 
@@ -102,7 +101,7 @@ Live Example: <https://red-green-blue-buttons.netlify.app/>
 **Usage**
 `}
       </Markdown>
-        <RgbButtonsTsxCode />
+      <RgbButtonsTsxCode />
       <Markdown>
 {`
 **License**
@@ -123,10 +122,10 @@ Repository: <https://github.com/cemcelikgh/app-testing>
 
 ### todos
 
-Live Demo: <https://what-needs-to-be-d0ne.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/todos/>  
 Repository: <https://github.com/cemcelikgh/todos>
 
-[![todos Preview](/todos.png "Display todos")](https://what-needs-to-be-d0ne.netlify.app/)
+[![todos Preview](/todos.png "Display todos")](https://cemcelikgh.github.io/todos/)
 
 ***
 
@@ -134,46 +133,51 @@ Repository: <https://github.com/cemcelikgh/todos>
 
 ### 25 + 5 Clock
 
-Live Demo: <https://session-and-break-timer.netlify.app/>  
-Repository: <https://github.com/cemcelikgh/25-plus-5-clock>
+Live: <https://cemcelikgh.github.io/session-and-break-timer/>  
+CodePen: <https://codepen.io/cemcelikcp/pen/BagdJLJ>  
+Repository: <https://github.com/cemcelikgh/session-and-break-timer>
 
-[![25 + 5 Clock Preview](/25-plus-5-clock.png "Display 25 + 5 Clock")](https://session-and-break-timer.netlify.app/)
+[![25 + 5 Clock Preview](/session-and-break-timer.png "Display 25 + 5 Clock")](https://cemcelikgh.github.io/session-and-break-timer/)
 
 ***
 
 ### JavaScript Calculator
 
-Live Demo: <https://javascript-calculating-machine.netlify.app/>  
+Live: <https://cemcelikgh.github.io/javascript-calculator/>  
+CodePen: <https://codepen.io/cemcelikcp/pen/jOjyzrX>  
 Repository: <https://github.com/cemcelikgh/javascript-calculator>
 
-[![JavaScript Calculator Preview](/javascript-calculator.png "Display JavaScript Calculator")](https://javascript-calculating-machine.netlify.app/)
+[![JavaScript Calculator Preview](/javascript-calculator.png "Display JavaScript Calculator")](https://cemcelikgh.github.io/javascript-calculator/)
 
 ***
 
 ### Drum Machine
 
-Live Demo: <https://drum-keyboard.netlify.app/>  
+Live: <https://cemcelikgh.github.io/drum-machine/>  
+CodePen: <https://codepen.io/cemcelikcp/pen/wvLGNJQ>  
 Repository: <https://github.com/cemcelikgh/drum-machine>
 
-[![Drum Machine Preview](/drum-machine.png "Display Drum Machine")](https://drum-keyboard.netlify.app/)
+[![Drum Machine Preview](/drum-machine.png "Display Drum Machine")](https://cemcelikgh.github.io/drum-machine/)
 
 ***
 
 ### Markdown Previewer
 
-Live Demo: <https://markd0wn-editor.netlify.app/>  
-Repository: <https://github.com/cemcelikgh/markdown-previewer>
+Live: <https://cemcelikgh.github.io/markdown-editor/>  
+CodePen: <https://codepen.io/cemcelikcp/pen/eYwNjGx>  
+Repository: <https://github.com/cemcelikgh/markdown-editor>
 
-[![Markdown Previewer Preview](/markdown-previewer.png "Display Markdown Previewer")](https://markd0wn-editor.netlify.app/)
+[![Markdown Previewer Preview](/markdown-previewer.png "Display Markdown Previewer")](https://cemcelikgh.github.io/markdown-editor/)
 
 ***
 
 ### Random Quote Machine
 
-Live Demo: <https://rand0m-quote-machine.netlify.app/>  
+Live: <https://cemcelikgh.github.io/random-quote-machine/>  
+CoodePen: <https://codepen.io/cemcelikcp/pen/mdZyMag>  
 Repository: <https://github.com/cemcelikgh/random-quote-machine>
 
-[![Random Quote Machine Preview](/random-quote-machine.png "Display Random Quote Machine")](https://rand0m-quote-machine.netlify.app/)
+[![Random Quote Machine Preview](/random-quote-machine.png "Display Random Quote Machine")](https://cemcelikgh.github.io/random-quote-machine/)
 
 ***
 
@@ -181,46 +185,46 @@ Repository: <https://github.com/cemcelikgh/random-quote-machine>
 
 ### Pokémon Search
 
-Live Demo: <https://pocket-monsters-search.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/pokemon-search/>  
 Repository: <https://github.com/cemcelikgh/pokemon-search>
 
-[![Pokémon Search Preview](/pokemon-search.png "Display Pokémon Search")](https://pocket-monsters-search.netlify.app/)
+[![Pokémon Search Preview](/pokemon-search.png "Display Pokémon Search")](https://cemcelikgh.github.io/pokemon-search/)
 
 ***
 
 ### Cash Register
 
-Live Demo: <https://cash-till.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/cash-register/>  
 Repository: <https://github.com/cemcelikgh/cash-register>
 
-[![Cash Register Preview](/cash-register.png "Display Cash Register")](https://cash-till.netlify.app/)
+[![Cash Register Preview](/cash-register.png "Display Cash Register")](https://cemcelikgh.github.io/cash-register/)
 
 ***
 
 ### Telephone Number Validator
 
-Live Demo: <https://usa-phone-number-validator.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/telephone-number-validator/>  
 Repository: <https://github.com/cemcelikgh/telephone-number-validator>
 
-[![Telephone Number Validator Preview](/telephone-number-validator.png "Display Telephone Number Validator")](https://usa-phone-number-validator.netlify.app/)
+[![Telephone Number Validator Preview](/telephone-number-validator.png "Display Telephone Number Validator")](https://cemcelikgh.github.io/telephone-number-validator/)
 
 ***
 
 ### Roman Numeral Converter
 
-Live Demo: <https://arabic-to-roman-numeral-converter.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/roman-numeral-converter/>  
 Repository: <https://github.com/cemcelikgh/roman-numeral-converter>
 
-[![Roman Numeral Converter Preview](/roman-numeral-converter.png "Display Roman Numeral Converter")](https://arabic-to-roman-numeral-converter.netlify.app/)
+[![Roman Numeral Converter Preview](/roman-numeral-converter.png "Display Roman Numeral Converter")](https://cemcelikgh.github.io/roman-numeral-converter/)
 
 ***
 
 ### Palindrome Checker
 
-Live Demo: <https://is-it-a-palindrome.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/palindrome-checker/>  
 Repository: <https://github.com/cemcelikgh/palindrome-checker>
 
-[![Palindrome Checker Preview](/palindrome-checker.png "Display Palindrome Checker")](https://is-it-a-palindrome.netlify.app/)
+[![Palindrome Checker Preview](/palindrome-checker.png "Display Palindrome Checker")](https://cemcelikgh.github.io/palindrome-checker/)
 
 ***
 
@@ -275,19 +279,19 @@ Repository: <https://github.com/cemcelikgh/survey-form>
 
 ### League of Legends Champion Store
 
-Live Demo: <https://league-of-legends-champion-store.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/league-of-legends-champion-store/>  
 Repository: <https://github.com/cemcelikgh/league-of-legends-champion-store>
 
-[![League of Legends Champion Store Preview](/league-of-legends-champion-store.png "Display League of Legends Champion Store")](https://league-of-legends-champion-store.netlify.app/)
+[![League of Legends Champion Store Preview](/league-of-legends-champion-store.png "Display League of Legends Champion Store")](https://cemcelikgh.github.io/league-of-legends-champion-store/)
 
 ***
 
 ### Courses to Learn
 
-Live Demo: <https://courses-to-learn.netlify.app/>  
+Live Demo: <https://cemcelikgh.github.io/courses-to-learn/>  
 Repository: <https://github.com/cemcelikgh/courses-to-learn>
 
-[![Courses to Learn Preview](/courses-to-learn.png "Display Courses to Learn")](https://courses-to-learn.netlify.app/)
+[![Courses to Learn Preview](/courses-to-learn.png "Display Courses to Learn")](https://cemcelikgh.github.io/courses-to-learn/)
 
 ***
 
